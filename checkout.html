@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paiement — KAIRO</title>
+<meta name="description" content="Finalise ta commande KAIRO.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">KAIRO</a>
+  <nav class="header-nav" aria-label="Navigation principale">
+    <a href="shop.html">Boutique</a>
+  </nav>
+  <button class="cart-btn" type="button">
+    Panier&nbsp;<span class="cart-count">0</span>
+  </button>
+</header>
+
+<main data-checkout>
+<div data-checkout-root>
+  <div class="checkout">
+    <section class="co-form" aria-label="Paiement">
+      <h1>Finaliser</h1>
+
+      <form data-checkout-form id="checkoutForm">
+        <fieldset>
+          <legend>Contact</legend>
+          <label>Email <input type="email" name="email" required autocomplete="email" placeholder="vous@exemple.fr"></label>
+        </fieldset>
+        <fieldset>
+          <legend>Livraison</legend>
+          <label>Prénom <input name="first" required autocomplete="given-name"></label>
+          <label>Nom <input name="last" required autocomplete="family-name"></label>
+          <label>Adresse <input name="addr" required autocomplete="address-line1"></label>
+          <div class="co-row">
+            <label>Ville <input name="city" required autocomplete="address-level2"></label>
+            <label>Code <input name="zip" required autocomplete="postal-code" inputmode="numeric"></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Paiement</legend>
+          <label>Numéro de carte <input inputmode="numeric" name="card" required placeholder="1234 5678 9012 3456" autocomplete="cc-number"></label>
+          <div class="co-row">
+            <label>Expiry <input name="exp" required placeholder="MM/AA" autocomplete="cc-exp"></label>
+            <label>CVC <input name="cvc" required inputmode="numeric" placeholder="123" autocomplete="cc-csc"></label>
+          </div>
+          <p class="co-secure">Paiement sécurisé · CB · Apple Pay · PayPal · 3-D Secure</p>
+        </fieldset>
+        <button class="btn btn-primary btn-block" type="submit" id="payBtn">Payer</button>
+      </form>
+    </section>
+
+    <aside class="co-summary" data-checkout-summary aria-label="Récapitulatif"></aside>
+  </div>
+</div>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <p><strong>KAIRO</strong> — conçue à Paris, fabriquée en Europe.</p>
+  <p class="footer-fine">Boutique de démonstration : le paiement ne se déclenche pas, aucune carte n'est demandée pour de vrai.</p>
+</footer>
+
+<script src="products.js"></script>
+<script src="cart.js"></script>
+</body>
+</html>
