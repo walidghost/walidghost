@@ -3,26 +3,22 @@
    Type    : Anton (display), Archivo (texte/UI) */
 
 :root {
-  --paper: #F2F0E9;
-  --paper-deep: #E7E4D9;
-  --ink: #191B19;
-  --ink-soft: #474A45;
-  --cobalt: #2438F5;
-  --cobalt-press: #1B2BC4;
-  --brass: #B08A3C;
-  --line: #DAD7C9;
-  --good: #2E7D4F;
+  --paper: #FFFDF9; /* Fond crème très doux */
+  --paper-deep: #F7F1E1;
+  --ink: #2D3436; /* Gris très foncé plus doux que le noir */
+  --ink-soft: #636E72;
+  --cobalt: #FF7675; /* Rose corail chaleureux au lieu du bleu */
+  --cobalt-press: #E17055;
+  --brass: #fab1a0;
+  --line: #EFEDE1;
+  --good: #00B894;
 
-  --font-display: "Anton", "Arial Narrow", sans-serif;
+  --font-display: "Archivo", sans-serif; /* Moins agressif qu'Anton */
   --font-sans: "Archivo", "Segoe UI", system-ui, sans-serif;
 
   --gutter: clamp(20px, 5vw, 72px);
   --maxw: 1180px;
 }
-
-* { box-sizing: border-box; }
-
-html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
@@ -32,12 +28,35 @@ body {
   color: var(--ink);
   background: var(--paper);
   -webkit-font-smoothing: antialiased;
+  border-top: 6px solid var(--cobalt); /* Barre de rappel couleur en haut */
 }
 
-h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.02; margin: 0 0 .4em; }
-h2 { font-size: clamp(2rem, 4.5vw, 3.4rem); letter-spacing: .01em; }
-h3 { font-size: 1.35rem; }
-p { margin: 0 0 1em; max-width: 60ch; }
+h1, h2, h3 { font-family: var(--font-sans); font-weight: 800; line-height: 1.1; margin: 0 0 .4em; }
+h1 { letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); letter-spacing: -0.01em; }
+
+/* Animation du hero spécifique jouets */
+.hero-visual {
+  filter: drop-shadow(0 20px 40px rgba(255, 118, 117, 0.15));
+}
+
+.bottle-body { fill: #FFEAA7; } /* Couleur boîte jouet par défaut */
+.bottle-line { stroke: var(--ink); stroke-width: 2.5; }
+.bottle-cap { fill: var(--cobalt); } /* Touche de couleur sur l'objet */
+
+/* Badge de confiance spécifique bébé */
+.trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background: #E8F5E9;
+  color: #2E7D32;
+  border-radius: 99px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
 
 a { color: inherit; }
 

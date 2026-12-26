@@ -241,7 +241,7 @@
             '<div class="co-success" role="status">' +
               '<p class="co-success-mark">✓</p>' +
               '<h1>Commande ' + orderId + '</h1>' +
-              '<p>Merci. Votre KAIRO est en préparation. Un e-mail de confirmation vient de partir — livraison 48 h, 30 jours pour essayer.</p>' +
+              '<p>Merci ! Votre commande est confirmée. Un e-mail de suivi vient de partir — expédition sous 24 h, 30 jours pour essayer.</p>' +
               '<a class="btn btn-primary" href="shop.html">Retour à la boutique</a>' +
             '</div>';
           renderDrawer();

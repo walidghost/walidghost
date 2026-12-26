@@ -3,22 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Boutique — KAIRO</title>
-<meta name="description" content="Toute la collection KAIRO : gourdes isothermes, coffrets, accessoires. Livraison offerte, 30 jours pour essayer.">
+<title>Boutique — SETTIGATION KIDS</title>
+<meta name="description" content="Découvrez nos boîtes magiques sensorielles et accessoires Montessori pour l'éveil des bébés.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="site-header">
-  <a class="brand" href="index.html">KAIRO</a>
+  <a class="brand" href="index.html">SETTIGATION <span>· KIDS</span></a>
   <nav class="header-nav" aria-label="Navigation principale">
     <a href="shop.html">Boutique</a>
-    <a href="index.html#methode">Méthode</a>
-    <a href="index.html#avis">Avis</a>
-    <a href="index.html#garantie">Garantie</a>
+    <a href="index.html#methode">Pourquoi ça marche</a>
+    <a href="index.html#avis">Avis Parents</a>
   </nav>
   <button class="cart-btn" type="button">
     Panier&nbsp;<span class="cart-count">0</span>
@@ -27,31 +26,30 @@
 
 <main>
 <section class="shop-head">
-  <h1>Toute la collection</h1>
-  <p class="shop-sub">Chaque pièce passe le même test : 200 retournements, 24 h isothermes, garantie à vie.</p>
+  <h1>La Boutique</h1>
+  <p class="shop-sub">Des jouets d'éveil sensoriel pensés pour stimuler la curiosité et l'autonomie des tout-petits.</p>
   <div class="filters" role="group" aria-label="Filtrer">
-    <button class="filter is-active" data-filter="all" type="button">Tout</button>
-    <button class="filter" data-filter="gourde" type="button">Gourdes</button>
-    <button class="filter" data-filter="coffret" type="button">Coffrets</button>
-    <button class="filter" data-filter="accessoire" type="button">Accessoires</button>
+    <button class="filter is-active" data-filter="all" type="button">Tous les produits</button>
+    <button class="filter" data-filter="boite" type="button">Boîtes Sensorielles</button>
+    <button class="filter" data-filter="recharge" type="button">Recharges & Tissus</button>
   </div>
 </section>
 
 <section class="shop-grid-wrap">
-  <div class="product-grid product-grid--shop" data-products data-featured-all data-category-map='{"kairo-one":"gourde","kairo-duo":"coffret","kairo-capsule":"gourde","kairo-tote":"accessoire"}'></div>
+  <div class="product-grid product-grid--shop" data-products data-featured-all data-category-map='{"boite-magique-bebe":"boite","pack-duo-famille":"boite","recharge-tissus-sensoriels":"recharge"}'></div>
 </section>
 
 <section class="trust">
-  <p>Livraison 48 h <em>offerte</em></p>
+  <p>Livraison 48h <em>offerte</em></p>
   <p>30 jours <em>satisfait ou remboursé</em></p>
-  <p>Garantie <em>à vie</em></p>
+  <p>Matières <em>100% sécurisées</em></p>
 </section>
 
 </main>
 
 <footer class="site-footer">
-  <p><strong>KAIRO</strong> — conçue à Paris, fabriquée en Europe.</p>
-  <p class="footer-fine">Boutique de démonstration : contenu fictif, prêt à recevoir vos vrais produits.</p>
+  <p><strong>SETTIGATION KIDS</strong> — Éveil et pédagogie Montessori.</p>
+  <p class="footer-fine">Boutique officielle de démonstration inspirée des tendances TikTok.</p>
 </footer>
 
 <script src="products.js"></script>
@@ -65,7 +63,7 @@ document.querySelectorAll(".filter").forEach(function (btn) {
     var map = JSON.parse(document.querySelector("[data-products]").dataset.categoryMap || "{}");
     document.querySelectorAll(".product-grid--shop .p-card").forEach(function (card) {
       var slug = card.getAttribute("href").split("slug=")[1];
-      var cat = map[slug] || "gourde";
+      var cat = map[slug] || "boite";
       card.style.display = (f === "all" || cat === f) ? "" : "none";
     });
   });

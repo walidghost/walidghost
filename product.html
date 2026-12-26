@@ -3,21 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KAIRO</title>
+<title>SETTIGATION KIDS</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="site-header">
-  <a class="brand" href="index.html">KAIRO</a>
+  <a class="brand" href="index.html">SETTIGATION <span>· KIDS</span></a>
   <nav class="header-nav" aria-label="Navigation principale">
     <a href="shop.html">Boutique</a>
-    <a href="index.html#methode">Méthode</a>
-    <a href="index.html#avis">Avis</a>
-    <a href="index.html#garantie">Garantie</a>
+    <a href="index.html#methode">Pourquoi ça marche</a>
+    <a href="index.html#avis">Avis Parents</a>
   </nav>
   <button class="cart-btn" type="button">
     Panier&nbsp;<span class="cart-count">0</span>
@@ -36,34 +35,33 @@
 <section class="reviews reviews--detail" id="avis">
   <div class="review">
     <p class="stars" aria-label="5 étoiles sur 5">★★★★★</p>
-    <blockquote>« J'avais trois gourdes, je n'en garde qu'une. Le café de 7 h est encore chaud à 20 h. »</blockquote>
-    <cite>Camille R. — Lyon · Achat vérifié</cite>
+    <blockquote>« Mon bébé y joue 30 minutes d'affilée. Un vrai gain de temps et de sérénité. »</blockquote>
+    <cite>Clara B. — Lille · Achat vérifié</cite>
   </div>
   <div class="review">
     <p class="stars" aria-label="5 étoiles sur 5">★★★★★</p>
-    <blockquote>« La seule que je n'ai jamais retournée dans mon sac sans paniquer. »</blockquote>
-    <cite>Mehdi B. — Paris · Achat vérifié</cite>
+    <blockquote>« Les tissus sont supers doux et passent à la machine. Rien à redire. »</blockquote>
+    <cite>Nicolas P. — Rennes · Achat vérifié</cite>
   </div>
 </section>
 
 <section class="trust">
-  <p>Livraison 48 h <em>offerte</em></p>
+  <p>Livraison 48h <em>offerte</em></p>
   <p>30 jours <em>satisfait ou remboursé</em></p>
-  <p>Garantie <em>à vie</em></p>
+  <p>Matières <em>100% sécurisées</em></p>
   <p>Paiement <em>CB · Apple Pay · PayPal</em></p>
 </section>
 
 </main>
 
 <footer class="site-footer">
-  <p><strong>KAIRO</strong> — conçue à Paris, fabriquée en Europe.</p>
+  <p><strong>SETTIGATION KIDS</strong> — Éveil et pédagogie Montessori.</p>
   <p class="footer-fine">Boutique de démonstration : contenu fictif, prêt à recevoir vos vrais produits.</p>
 </footer>
 
 <script src="products.js"></script>
 <script src="cart.js"></script>
 <script>
-// Met à jour le fil d'ariane avec le nom du produit courant
 document.addEventListener("DOMContentLoaded", function () {
   var crumb = document.getElementById("crumbName");
   var m = document.querySelector(".pd-name");
